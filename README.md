@@ -28,7 +28,7 @@ This sub-project was funded through the [NGI0 Commons Fund](https://nlnet.nl/com
 | Date       | Change                                                                                                                                                                                          | Link                                                                                        |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | 2026-10-08 | Four-channel receiver: angle-of-arrival polar display, real-time phase comparison, IQ snapshot capture to a PC over gigabit Ethernet. FPGA1 now free of Xilinx IP (openCMUL, openCDIV, openFFT) | [/Documentation/iq_capture](./Documentation/iq_capture/README.md)                           |
-| 2026-09-30 | RASBB Revision C manufacturing started                                                                                                                                                          |                                                                                             |
+| 2026-09-30 | RASBB Revision C                                                                                                                                                           |                                                                                             |
 | 2026-07-24 | RASPMO - 4ch Spectrum Monitor/Phase analysis                                                                                                                                                    | [/RASPMO](./RASPMO)                                                                         |
 | 2026-06-30 | RASANT2400 - 2.4 GHz antenna for RF front ends                                                                                                                                                  | [/RASANT2400](./RASANT2400)                                                                 |
 | 2026-04-15 | RASRF2400WBMC - directional 4-channel RF front end for Angle-of-Arrival estimation                                                                                                              | [/RASRF2400WBMC](./RASRF2400WBMC/README.md)                                                 |
@@ -61,14 +61,19 @@ Testing and bringing up is now ongoing. First results and findings can be found 
 | **RASANT2400** | 2.4 GHz antenna for RF front ends| [/RASANT2400](./RASANT2400) |
 
 
+
+
+
 [![First RA-Sentinel prototype with QM-Tech board](https://raw.githubusercontent.com/Tobias-DG3YEV/RA-Sentinel/main/Images/RFFE2400_QMTech.png)](https://raw.githubusercontent.com/Tobias-DG3YEV/RA-Sentinel/main/Images/RFFE2400_QMTech.png)
 *Picture 1: First RA-Sentinel prototype based on the QM-Tech Artix-7 board and a newly designed RF front end connected via PMOD.*
+FPGA development board reference: <https://de.aliexpress.com/item/1005006473783593.html>
 
 
 [![RA-Sentinel prototype Revision A](https://raw.githubusercontent.com/Tobias-DG3YEV/RA-Sentinel/main/Images/RASBB_RASRF2400WB.JPG)](https://raw.githubusercontent.com/Tobias-DG3YEV/RA-Sentinel/main/Images/RASBB_RASRF2400WB.JPG)
 *Picture 2: RA-Sentinel prototype Revision A with RF front-end board RASRF2400WB.*
 
-FPGA development board reference: <https://de.aliexpress.com/item/1005006473783593.html>
+[![RA-Sentinel baseboard RASBB Rev AC with RASRF2400WBMC Rev B front end](Images/RASBB_RevAC_RASRF2400WBMC_RevB.jpg)](Images/RASBB_RevAC_RASRF2400WBMC_RevB.jpg)
+*Picture 3: RA-Sentinel baseboard RASBB Rev AC with the 4-channel phase-coherent front end RASRF2400WBMC Rev B (AoA).*
 
 ---
 
@@ -210,4 +215,3 @@ The received 802.11 frame info packet that is streamed upon each complete frame 
 
 Project Maintainer: Tobias Weber, Mina Daneshpajouh
 
-Last updated: 17. May. 2026
