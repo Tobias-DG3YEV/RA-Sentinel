@@ -1,13 +1,13 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "bdc7dd02-7435-4329-9e94-2b501df3f150")
 	(paper "A4")
 	(title_block
 		(title "RASentinel Radio Frontend 2400MHz Wideband Multi-Channel ")
-		(date "2026-04-04")
-		(rev "A")
+		(date "2026-12-13")
+		(rev "B.0")
 		(company "Mina Daneshpajouh")
 	)
 	(lib_symbols
@@ -18,8 +18,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J7"
 				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -28,6 +32,8 @@
 			)
 			(property "Value" "PCIexpress_x8"
 				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -36,29 +42,35 @@
 			)
 			(property "Footprint" "Connector_PCBEdge:BUS_PCIexpress_x8"
 				(at 3.048 -142.494 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "PCIexpress_x8_0_0"
@@ -140,6 +152,888 @@
 					(effects
 						(font
 							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 15.24 -2.54 180)
+					(length 3.81)
+					(name "~{PRSNT1}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 -5.08 180)
+					(length 3.81)
+					(name "+12V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 -7.62 180)
+					(length 3.81)
+					(name "+12V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -10.16 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -12.7 180)
+					(length 3.81)
+					(name "TCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -15.24 180)
+					(length 3.81)
+					(name "TDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -17.78 180)
+					(length 3.81)
+					(name "TDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -20.32 180)
+					(length 3.81)
+					(name "TMS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 -22.86 180)
+					(length 3.81)
+					(name "+3.3V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 15.24 -25.4 180)
+					(length 3.81)
+					(name "+3.3V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -27.94 180)
+					(length 3.81)
+					(name "~{PERST}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -33.02 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -35.56 180)
+					(length 3.81)
+					(name "REFCLK+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -38.1 180)
+					(length 3.81)
+					(name "REFCLK-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -40.64 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -43.18 180)
+					(length 3.81)
+					(name "PERp0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -45.72 180)
+					(length 3.81)
+					(name "PERn0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -48.26 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 15.24 -53.34 180)
+					(length 3.81)
+					(name "RSVD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -55.88 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -58.42 180)
+					(length 3.81)
+					(name "PERp1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -60.96 180)
+					(length 3.81)
+					(name "PERn1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -63.5 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -66.04 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -68.58 180)
+					(length 3.81)
+					(name "PERp2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -71.12 180)
+					(length 3.81)
+					(name "PERn2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -73.66 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -76.2 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -78.74 180)
+					(length 3.81)
+					(name "PERp3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -81.28 180)
+					(length 3.81)
+					(name "PERn3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -83.82 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 15.24 -86.36 180)
+					(length 3.81)
+					(name "RSVD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 15.24 -91.44 180)
+					(length 3.81)
+					(name "RSVD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -93.98 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -96.52 180)
+					(length 3.81)
+					(name "PERp4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -99.06 180)
+					(length 3.81)
+					(name "PERn4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -101.6 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -104.14 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -106.68 180)
+					(length 3.81)
+					(name "PERp5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -109.22 180)
+					(length 3.81)
+					(name "PERn5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -111.76 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -114.3 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -116.84 180)
+					(length 3.81)
+					(name "PERp6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -119.38 180)
+					(length 3.81)
+					(name "PERn6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -121.92 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -124.46 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -127 180)
+					(length 3.81)
+					(name "PERp7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 -129.54 180)
+					(length 3.81)
+					(name "PERn7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -132.08 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
 						)
 					)
 				)
@@ -1025,888 +1919,6 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 15.24 -2.54 180)
-					(length 3.81)
-					(name "~{PRSNT1}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 15.24 -5.08 180)
-					(length 3.81)
-					(name "+12V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 15.24 -7.62 180)
-					(length 3.81)
-					(name "+12V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -10.16 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -12.7 180)
-					(length 3.81)
-					(name "TCK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -15.24 180)
-					(length 3.81)
-					(name "TDI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -17.78 180)
-					(length 3.81)
-					(name "TDO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -20.32 180)
-					(length 3.81)
-					(name "TMS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 15.24 -22.86 180)
-					(length 3.81)
-					(name "+3.3V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 15.24 -25.4 180)
-					(length 3.81)
-					(name "+3.3V"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -27.94 180)
-					(length 3.81)
-					(name "~{PERST}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -33.02 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -35.56 180)
-					(length 3.81)
-					(name "REFCLK+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -38.1 180)
-					(length 3.81)
-					(name "REFCLK-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -40.64 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -43.18 180)
-					(length 3.81)
-					(name "PERp0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -45.72 180)
-					(length 3.81)
-					(name "PERn0"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -48.26 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 15.24 -53.34 180)
-					(length 3.81)
-					(name "RSVD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A19"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -55.88 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -58.42 180)
-					(length 3.81)
-					(name "PERp1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -60.96 180)
-					(length 3.81)
-					(name "PERn1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -63.5 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -66.04 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -68.58 180)
-					(length 3.81)
-					(name "PERp2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A25"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -71.12 180)
-					(length 3.81)
-					(name "PERn2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A26"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -73.66 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A27"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -76.2 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A28"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -78.74 180)
-					(length 3.81)
-					(name "PERp3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A29"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 15.24 -81.28 180)
-					(length 3.81)
-					(name "PERn3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A30"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -83.82 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A31"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 15.24 -86.36 180)
-					(length 3.81)
-					(name "RSVD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A32"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 15.24 -91.44 180)
-					(length 3.81)
-					(name "RSVD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -93.98 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A34"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -96.52 180)
-					(length 3.81)
-					(name "PERp4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A35"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -99.06 180)
-					(length 3.81)
-					(name "PERn4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A36"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -101.6 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A37"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -104.14 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A38"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -106.68 180)
-					(length 3.81)
-					(name "PERp5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A39"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -109.22 180)
-					(length 3.81)
-					(name "PERn5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A40"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -111.76 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A41"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -114.3 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A42"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -116.84 180)
-					(length 3.81)
-					(name "PERp6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A43"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -119.38 180)
-					(length 3.81)
-					(name "PERn6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A44"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -121.92 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A45"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -124.46 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A46"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -127 180)
-					(length 3.81)
-					(name "PERp7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A47"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 15.24 -129.54 180)
-					(length 3.81)
-					(name "PERn7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A48"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -132.08 180)
-					(length 3.81)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A49"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 			)
 			(embedded_fonts no)
 		)
@@ -1988,10 +2000,6 @@
 		(uuid "0dde8e66-1d7f-4e2c-a05f-7b1b63fcac56")
 	)
 	(no_connect
-		(at 129.54 157.48)
-		(uuid "1120ea46-a675-4c4c-8354-45db46a6a5f8")
-	)
-	(no_connect
 		(at 99.06 73.66)
 		(uuid "2b132184-bdce-443e-87dd-b5015ecb743e")
 	)
@@ -2020,16 +2028,20 @@
 		(uuid "57d9b12a-d54e-49cd-a254-fb5baa869ef2")
 	)
 	(no_connect
-		(at 129.54 167.64)
-		(uuid "78232999-3c9e-4c54-9cbc-4bacbacef377")
+		(at 129.54 132.08)
+		(uuid "5ec66df7-f1e6-4a1a-84e9-159ba7a75498")
+	)
+	(no_connect
+		(at 99.06 144.78)
+		(uuid "75900e0b-7394-4efe-b9f8-68157a431718")
 	)
 	(no_connect
 		(at 99.06 96.52)
 		(uuid "82e09b2b-4933-4996-8430-6b3e33b42e1a")
 	)
 	(no_connect
-		(at 99.06 175.26)
-		(uuid "9b3398af-2e0e-4eae-bc24-da2f6b0f8c72")
+		(at 129.54 93.98)
+		(uuid "8d8e863e-ec27-403c-966c-c0901a1b81d1")
 	)
 	(no_connect
 		(at 129.54 66.04)
@@ -2040,20 +2052,24 @@
 		(uuid "9d010295-057d-423d-a259-8e0dd6dab1d8")
 	)
 	(no_connect
+		(at 99.06 142.24)
+		(uuid "a4cbfe7d-2dd2-4063-9177-2359a0d428a0")
+	)
+	(no_connect
 		(at 99.06 172.72)
 		(uuid "a55cb2ee-fe8f-4d1c-a8fc-1eaa7d314be2")
 	)
 	(no_connect
-		(at 129.54 160.02)
-		(uuid "c4c543e4-920f-43ac-b881-93f317f50d7b")
+		(at 129.54 96.52)
+		(uuid "ba060b75-1e84-43f2-b64a-5f30eb634170")
+	)
+	(no_connect
+		(at 129.54 129.54)
+		(uuid "c20b1eae-d0bf-4e6a-a120-b799477faf15")
 	)
 	(no_connect
 		(at 99.06 162.56)
 		(uuid "c5075478-ef9b-498b-9096-85862cfa962a")
-	)
-	(no_connect
-		(at 129.54 180.34)
-		(uuid "c80b1fc0-8a76-4b6c-953d-e57dce34ff59")
 	)
 	(no_connect
 		(at 129.54 68.58)
@@ -2073,7 +2089,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 124.46) (xy 99.06 124.46)
+			(xy 85.09 124.46) (xy 99.06 124.46)
 		)
 		(stroke
 			(width 0)
@@ -2143,6 +2159,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 175.26) (xy 85.09 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d7cbe0b-d3c0-4e4d-bcba-192f9e3fa35b")
+	)
+	(wire
+		(pts
 			(xy 129.54 88.9) (xy 147.32 88.9)
 		)
 		(stroke
@@ -2170,6 +2196,16 @@
 			(type default)
 		)
 		(uuid "1fe7dedb-36eb-4f5d-80f2-46dde276e179")
+	)
+	(wire
+		(pts
+			(xy 129.54 167.64) (xy 147.32 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "222e6166-6c60-4c60-83be-301f5dc95d77")
 	)
 	(wire
 		(pts
@@ -2240,16 +2276,6 @@
 			(type default)
 		)
 		(uuid "2e290acc-1bf2-458d-aa45-d0b084e3e2f1")
-	)
-	(wire
-		(pts
-			(xy 129.54 96.52) (xy 147.32 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ff415c2-9939-4c19-9956-c9fbdae19a5e")
 	)
 	(wire
 		(pts
@@ -2343,7 +2369,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 152.4) (xy 99.06 152.4)
+			(xy 85.09 152.4) (xy 99.06 152.4)
 		)
 		(stroke
 			(width 0)
@@ -2413,26 +2439,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 132.08) (xy 147.32 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cc5ee3f-03c6-433a-a133-64b1dd6d6e85")
-	)
-	(wire
-		(pts
-			(xy 83.82 144.78) (xy 99.06 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7225d2a6-c3ad-4d49-a18a-9eb9fbeb787e")
-	)
-	(wire
-		(pts
 			(xy 129.54 121.92) (xy 147.32 121.92)
 		)
 		(stroke
@@ -2453,7 +2459,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 127) (xy 99.06 127)
+			(xy 85.09 127) (xy 99.06 127)
 		)
 		(stroke
 			(width 0)
@@ -2500,16 +2506,6 @@
 			(type default)
 		)
 		(uuid "7c8d9cda-d4f1-4eb8-bf94-df1cf5875fea")
-	)
-	(wire
-		(pts
-			(xy 129.54 93.98) (xy 147.32 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d9a6d6b-72ae-46b8-abfe-1eb890a28522")
 	)
 	(wire
 		(pts
@@ -2583,7 +2579,17 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 154.94) (xy 99.06 154.94)
+			(xy 129.54 160.02) (xy 147.32 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9793a229-1995-4d0d-98c1-eb6ce7e0f9e7")
+	)
+	(wire
+		(pts
+			(xy 85.09 154.94) (xy 99.06 154.94)
 		)
 		(stroke
 			(width 0)
@@ -2593,7 +2599,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 116.84) (xy 99.06 116.84)
+			(xy 85.09 116.84) (xy 99.06 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2653,7 +2659,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 114.3) (xy 99.06 114.3)
+			(xy 85.09 114.3) (xy 99.06 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2703,16 +2709,6 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 129.54) (xy 147.32 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d2a01048-ca44-42b2-b886-a469fe6418cf")
-	)
-	(wire
-		(pts
 			(xy 129.54 83.82) (xy 134.62 83.82)
 		)
 		(stroke
@@ -2720,16 +2716,6 @@
 			(type default)
 		)
 		(uuid "d54a7611-784c-4b7a-b394-45b18921eab5")
-	)
-	(wire
-		(pts
-			(xy 83.82 142.24) (xy 99.06 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8f47e06-086c-4dac-9853-ee52228d0bec")
 	)
 	(wire
 		(pts
@@ -2750,6 +2736,16 @@
 			(type default)
 		)
 		(uuid "da3e0945-dc07-4151-b422-8879317a6b63")
+	)
+	(wire
+		(pts
+			(xy 129.54 180.34) (xy 147.32 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da8032fa-ecd0-46c7-8837-a91003537628")
 	)
 	(wire
 		(pts
@@ -2850,6 +2846,16 @@
 			(type default)
 		)
 		(uuid "fb27583f-f7c4-4217-8031-f49e23255c35")
+	)
+	(wire
+		(pts
+			(xy 129.54 157.48) (xy 147.32 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fef128f4-6ab7-4c45-8d7e-a51035ddc3bd")
 	)
 	(label "GND"
 		(at 93.98 99.06 0)
@@ -3071,7 +3077,7 @@
 		)
 		(uuid "b76ed9af-37e7-4837-bea0-3aac49aed1c3")
 	)
-	(label "3V3OUT"
+	(label "3V3_OUT"
 		(at 133.35 73.66 0)
 		(effects
 			(font
@@ -3081,7 +3087,7 @@
 		)
 		(uuid "b96443c6-52a0-445e-80fe-f16aa2ed43d6")
 	)
-	(label "3V3OUT"
+	(label "3V3_OUT"
 		(at 90.17 71.12 0)
 		(effects
 			(font
@@ -3141,20 +3147,9 @@
 		)
 		(uuid "f7aea451-d774-4c2a-b8a8-a9bfdb967264")
 	)
-	(hierarchical_label "ADC1_DCLK_P"
-		(shape output)
-		(at 147.32 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "034ee664-aeff-454d-a7c8-d8bc67bc9b4f")
-	)
-	(hierarchical_label "ADC2_DC0_P"
+	(hierarchical_label "ADC_OUT7_P"
 		(shape input)
-		(at 83.82 124.46 180)
+		(at 85.09 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3163,9 +3158,9 @@
 		)
 		(uuid "0dc5214f-5654-437e-bc45-3361d197fada")
 	)
-	(hierarchical_label "ADC2_DC0_N"
+	(hierarchical_label "ADC_OUT7_N"
 		(shape input)
-		(at 83.82 127 180)
+		(at 85.09 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3174,18 +3169,29 @@
 		)
 		(uuid "12ab4604-2a21-4529-bcc1-0c50e436c959")
 	)
-	(hierarchical_label "ADC2_DCLK_P"
-		(shape output)
-		(at 147.32 132.08 0)
+	(hierarchical_label "ADC_LCLK_N"
+		(shape input)
+		(at 147.32 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "1808b854-d17a-4dd5-8862-b0e5b9305ad0")
+		(uuid "1c384a98-19ea-4433-8f71-68e39f7e96ae")
 	)
-	(hierarchical_label "ADC2_DB0_P"
+	(hierarchical_label "I2S_FSYNC"
+		(shape output)
+		(at 85.09 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "212f6604-1891-4ed6-ab07-5cc1dff50279")
+	)
+	(hierarchical_label "ADC_OUT6_P"
 		(shape input)
 		(at 147.32 149.86 0)
 		(effects
@@ -3196,18 +3202,7 @@
 		)
 		(uuid "24fe16ed-da37-4d05-99d0-b3ea907c01f9")
 	)
-	(hierarchical_label "ADC2_DCLK_N"
-		(shape output)
-		(at 147.32 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "39bec084-d693-42ec-8e0e-6fef9793135f")
-	)
-	(hierarchical_label "ADC1_FCLK_N"
+	(hierarchical_label "ADC_FCLK_N"
 		(shape input)
 		(at 85.09 106.68 180)
 		(effects
@@ -3218,7 +3213,7 @@
 		)
 		(uuid "486d0462-2580-4668-8723-4650d1773f35")
 	)
-	(hierarchical_label "ADC2_DD0_P"
+	(hierarchical_label "ADC_OUT8_P"
 		(shape input)
 		(at 147.32 119.38 0)
 		(effects
@@ -3229,7 +3224,7 @@
 		)
 		(uuid "4be44bc0-ebc6-4fea-a10f-ae6d1b4b5458")
 	)
-	(hierarchical_label "ADC2_DD0_N"
+	(hierarchical_label "ADC_OUT8_N"
 		(shape input)
 		(at 147.32 121.92 0)
 		(effects
@@ -3240,7 +3235,7 @@
 		)
 		(uuid "5382e687-4bd1-4035-92d8-0f7d8356e98b")
 	)
-	(hierarchical_label "ADC2_DB0_N"
+	(hierarchical_label "ADC_OUT6_N"
 		(shape input)
 		(at 147.32 147.32 0)
 		(effects
@@ -3251,9 +3246,9 @@
 		)
 		(uuid "55519cb4-450d-4e19-8c81-9f4efb1c20f4")
 	)
-	(hierarchical_label "ADC2_DA0_P"
+	(hierarchical_label "ADC_OUT5_P"
 		(shape input)
-		(at 82.55 154.94 180)
+		(at 85.09 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3262,9 +3257,9 @@
 		)
 		(uuid "55a0c865-71f4-4a8c-a073-30de7867d5ea")
 	)
-	(hierarchical_label "ADC1_DA0_N"
+	(hierarchical_label "ADC_OUT1_N"
 		(shape input)
-		(at 83.82 116.84 180)
+		(at 85.09 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3273,9 +3268,9 @@
 		)
 		(uuid "5aa2fd2d-c2ee-4f5a-b022-bbc8dde3e967")
 	)
-	(hierarchical_label "ADC1_DA0_P"
+	(hierarchical_label "ADC_OUT1_P"
 		(shape input)
-		(at 83.82 114.3 180)
+		(at 85.09 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3284,7 +3279,7 @@
 		)
 		(uuid "63f50bc1-9fc6-430b-a667-62de63b73973")
 	)
-	(hierarchical_label "ADC1_DB0_N"
+	(hierarchical_label "ADC_OUT2_N"
 		(shape input)
 		(at 147.32 111.76 0)
 		(effects
@@ -3295,7 +3290,7 @@
 		)
 		(uuid "7723a3ed-8474-4cd9-850a-ca4db2435503")
 	)
-	(hierarchical_label "ADC1_DD0_N"
+	(hierarchical_label "ADC_OUT4_N"
 		(shape input)
 		(at 147.32 88.9 0)
 		(effects
@@ -3306,7 +3301,18 @@
 		)
 		(uuid "78d45d07-fcfe-4364-923b-91d14a6b0c69")
 	)
-	(hierarchical_label "ADC1_DB0_P"
+	(hierarchical_label "ADC_LCLK_P"
+		(shape input)
+		(at 147.32 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7a5df8d5-2e2b-4674-9478-53d8d6a288e1")
+	)
+	(hierarchical_label "ADC_OUT2_P"
 		(shape input)
 		(at 147.32 109.22 0)
 		(effects
@@ -3317,9 +3323,9 @@
 		)
 		(uuid "7fee0aa6-753d-4ddc-a23c-29c56581a5ff")
 	)
-	(hierarchical_label "ADC2_DA0_N"
+	(hierarchical_label "ADC_OUT5_N"
 		(shape input)
-		(at 82.55 152.4 180)
+		(at 85.09 152.4 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3328,18 +3334,7 @@
 		)
 		(uuid "9bf3ae13-1682-4309-b444-c2394667423d")
 	)
-	(hierarchical_label "ADC2_FCLK_N"
-		(shape input)
-		(at 83.82 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a2b3e31b-65c7-4353-8af2-0acfa82fa346")
-	)
-	(hierarchical_label "ADC1_FCLK_P"
+	(hierarchical_label "ADC_FCLK_P"
 		(shape input)
 		(at 85.09 104.14 180)
 		(effects
@@ -3349,17 +3344,6 @@
 			(justify right)
 		)
 		(uuid "acb64a15-6502-492e-b7fd-980f5b21e36e")
-	)
-	(hierarchical_label "ADC1_DCLK_N"
-		(shape output)
-		(at 147.32 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b0cad909-ece7-47be-b112-4e530f83305d")
 	)
 	(hierarchical_label "GND"
 		(shape output)
@@ -3371,17 +3355,6 @@
 			(justify left)
 		)
 		(uuid "b718bb26-2445-4f63-9925-52f9150622a2")
-	)
-	(hierarchical_label "ADC2_FCLK_P"
-		(shape input)
-		(at 83.82 144.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b7475da9-afa0-4af2-89cf-ed7d67c49bd1")
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape input)
@@ -3405,7 +3378,7 @@
 		)
 		(uuid "bec90df3-3307-4558-95af-391a4cb634b1")
 	)
-	(hierarchical_label "ADC1_DC0_P"
+	(hierarchical_label "ADC_OUT3_P"
 		(shape input)
 		(at 85.09 91.44 180)
 		(effects
@@ -3416,7 +3389,7 @@
 		)
 		(uuid "c9c0dc68-0a5d-4524-b66e-60a3c59bfc01")
 	)
-	(hierarchical_label "ADC1_DC0_N"
+	(hierarchical_label "ADC_OUT3_N"
 		(shape input)
 		(at 85.09 88.9 180)
 		(effects
@@ -3427,7 +3400,18 @@
 		)
 		(uuid "d263597a-2fe7-4e62-a3b0-cd5658ccaf9e")
 	)
-	(hierarchical_label "ADC1_DD0_P"
+	(hierarchical_label "I2S_BCLK"
+		(shape output)
+		(at 147.32 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db31d41a-47ec-4fe0-a5b6-2e99c2350152")
+	)
+	(hierarchical_label "ADC_OUT4_P"
 		(shape input)
 		(at 147.32 86.36 0)
 		(effects
@@ -3437,6 +3421,17 @@
 			(justify left)
 		)
 		(uuid "ef1e278c-5c00-4a2e-a47c-12d4882f7811")
+	)
+	(hierarchical_label "I2S_DIN"
+		(shape output)
+		(at 147.32 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f365bd56-970c-4a33-bfe5-9cef0bc03b7a")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
@@ -3453,14 +3448,18 @@
 		(lib_id "PICexpress:PCIexpress_x8")
 		(at 114.3 50.8 0)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "639f4537-588c-4660-ad23-63af96f4add1")
 		(property "Reference" "J7"
 			(at 114.3 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3469,6 +3468,8 @@
 		)
 		(property "Value" "PCIexpress_x8"
 			(at 114.3 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3477,29 +3478,35 @@
 		)
 		(property "Footprint" "Connector_PCBEdge:BUS_PCIexpress_x8"
 			(at 117.348 193.294 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
 			(at 114.3 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" ""
 			(at 114.3 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "A40"
@@ -3797,7 +3804,7 @@
 			(uuid "e028c857-b49e-44b5-811d-fae9ceec869f")
 		)
 		(instances
-			(project "RASRF2400WBMC_Rev01"
+			(project "RASRF2400WBMC"
 				(path "/7df5c4db-2c52-4a30-8ac2-93959678fe01/f0f34c2d-9391-4b75-b64a-a0c7c3dc8c47"
 					(reference "J7")
 					(unit 1)

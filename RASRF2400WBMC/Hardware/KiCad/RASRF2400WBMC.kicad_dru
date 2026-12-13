@@ -131,3 +131,17 @@
 )
 
 
+
+# ---------------------------------------------------------------------------
+# Impedance control - JLCPCB JLC04161H-7628 (4 layers, 1.6 mm, outer 1 oz)
+# L1 F.Cu signal / L2 In1.Cu GND / L3 In2.Cu power / L4 B.Cu signal
+# 7628 prepreg 0.2104 mm (er 4.4), LPI mask er 3.8, JLC etch factor included
+#   50 OHM       : 0.35 mm track, keep other copper / GND pour >= 0.5 mm away (49.8-50.3 ohm)
+#   100 OHM DIFF : 0.19 mm track, 0.15 mm gap (99.6 ohm)
+# These widths are valid on F.Cu and B.Cu only. B.Cu lines need solid copper on In2.Cu below.
+# ---------------------------------------------------------------------------
+(rule "Impedance nets: outer layers only"
+	(layer inner)
+	(condition "A.NetClass == '50 OHM' || A.NetClass == '100 OHM DIFF'")
+	(constraint disallow track)
+)

@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 3.2,
-          "height": 3.2,
-          "width": 3.2
+          "drill": 0.0,
+          "height": 0.95,
+          "width": 0.9
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -60,102 +60,110 @@
           "width": 0.0
         },
         {
-          "gap": 0.1524,
-          "via_gap": 0.1651,
-          "width": 0.2159
+          "gap": 0.15,
+          "via_gap": 0.25,
+          "width": 0.19
         }
       ],
       "drc_exclusions": [
         [
-          "clearance|174975977|77125000|64384d1f-4096-460e-95a6-d2ffdeeeac02|99d5fd87-b43e-4180-be4d-4886b365057e",
+          "copper_edge_clearance|141350000|149145000|18d74ba4-9457-4f57-88c1-87c816b9d8b1|130bfe7a-11af-4181-97c5-d60e7b992c1c",
           ""
         ],
         [
-          "clearance|174975978|124300002|d8213c19-3b68-4b15-96c1-f336f2cef5c7|170de80c-1515-4fee-ae18-cdff10aa36d2",
+          "copper_edge_clearance|141350000|149145000|18d74ba4-9457-4f57-88c1-87c816b9d8b1|211a2e30-0b0e-4070-880b-8ee2da38f9eb",
           ""
         ],
         [
-          "clearance|174975978|92850001|d23011e3-db28-4142-abd4-72725978af0e|8f919e2c-ee05-4ba0-8d29-5eaa47c7742a",
+          "copper_edge_clearance|143950000|149145000|18d74ba4-9457-4f57-88c1-87c816b9d8b1|c77cd773-8408-48e7-b287-4c793e153a95",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|74550000|f799a8c6-c1b2-445e-af17-347c1b3e4019|979d7b0f-0d89-400c-b79f-169d8eced615",
+          "copper_edge_clearance|146900000|149145000|18d74ba4-9457-4f57-88c1-87c816b9d8b1|1c903c80-8288-4b8f-949e-46c6d97a0e28",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|74550000|f799a8c6-c1b2-445e-af17-347c1b3e4019|e6d6a96c-3207-4220-a27d-1c0b1b16daa6",
+          "copper_edge_clearance|146900000|149145000|18d74ba4-9457-4f57-88c1-87c816b9d8b1|8d99c10d-e386-46ec-b101-904f88182579",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|77150000|f799a8c6-c1b2-445e-af17-347c1b3e4019|e0dff986-b820-4588-a4d6-cd844609070a",
+          "copper_edge_clearance|182350000|70000000|ae520403-1959-4121-b719-637790848b45|979d7b0f-0d89-400c-b79f-169d8eced615",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|80100000|f799a8c6-c1b2-445e-af17-347c1b3e4019|142a28d1-0166-45dc-bc96-121e57ce3313",
+          "copper_edge_clearance|182350000|70000000|ae520403-1959-4121-b719-637790848b45|e6d6a96c-3207-4220-a27d-1c0b1b16daa6",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|80100000|f799a8c6-c1b2-445e-af17-347c1b3e4019|bd2e1934-8639-4971-a572-526f2619d6b6",
+          "copper_edge_clearance|182350000|72950000|ae520403-1959-4121-b719-637790848b45|e0dff986-b820-4588-a4d6-cd844609070a",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|90280500|f799a8c6-c1b2-445e-af17-347c1b3e4019|1dc4313a-4b07-495a-89b3-0109bdf7f561",
+          "copper_edge_clearance|182350000|75550000|ae520403-1959-4121-b719-637790848b45|142a28d1-0166-45dc-bc96-121e57ce3313",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|90280500|f799a8c6-c1b2-445e-af17-347c1b3e4019|3e9bdbe8-1f4c-47d6-b9a3-3cd0716400a6",
+          "copper_edge_clearance|182350000|75550000|ae520403-1959-4121-b719-637790848b45|bd2e1934-8639-4971-a572-526f2619d6b6",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|92880500|f799a8c6-c1b2-445e-af17-347c1b3e4019|2169bb1c-cb36-4cdb-b473-404f9c030189",
+          "copper_edge_clearance|182350000|89000000|ae520403-1959-4121-b719-637790848b45|1dc4313a-4b07-495a-89b3-0109bdf7f561",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|95830500|f799a8c6-c1b2-445e-af17-347c1b3e4019|76d1c06b-76ee-431f-875b-5d7756430540",
+          "copper_edge_clearance|182350000|89000000|ae520403-1959-4121-b719-637790848b45|3e9bdbe8-1f4c-47d6-b9a3-3cd0716400a6",
           ""
         ],
         [
-          "copper_edge_clearance|182350000|95830500|f799a8c6-c1b2-445e-af17-347c1b3e4019|c60da780-d5d4-474b-8346-ce2a9cc023d0",
+          "copper_edge_clearance|182350000|91950000|ae520403-1959-4121-b719-637790848b45|2169bb1c-cb36-4cdb-b473-404f9c030189",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|106011001|f799a8c6-c1b2-445e-af17-347c1b3e4019|8912a2d8-86d3-48c4-8183-898e9333e87e",
+          "copper_edge_clearance|182350000|94550000|ae520403-1959-4121-b719-637790848b45|76d1c06b-76ee-431f-875b-5d7756430540",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|106011001|f799a8c6-c1b2-445e-af17-347c1b3e4019|e08cc9a8-e8f4-487e-81bb-dbe86dd44a06",
+          "copper_edge_clearance|182350000|94550000|ae520403-1959-4121-b719-637790848b45|c60da780-d5d4-474b-8346-ce2a9cc023d0",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|108611001|f799a8c6-c1b2-445e-af17-347c1b3e4019|b22c3032-f533-434d-953b-d28ea66d61be",
+          "copper_edge_clearance|182430000|108000000|ae520403-1959-4121-b719-637790848b45|8912a2d8-86d3-48c4-8183-898e9333e87e",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|111561001|f799a8c6-c1b2-445e-af17-347c1b3e4019|285e875a-79a4-43b5-926a-45b9f35823f3",
+          "copper_edge_clearance|182430000|108000000|ae520403-1959-4121-b719-637790848b45|e08cc9a8-e8f4-487e-81bb-dbe86dd44a06",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|111561001|f799a8c6-c1b2-445e-af17-347c1b3e4019|c547c57d-f58f-44d9-a2ff-a833be98fc19",
+          "copper_edge_clearance|182430000|110950000|ae520403-1959-4121-b719-637790848b45|b22c3032-f533-434d-953b-d28ea66d61be",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|121741501|f799a8c6-c1b2-445e-af17-347c1b3e4019|764f48b0-1365-4734-b14a-497db3d552df",
+          "copper_edge_clearance|182430000|113550000|ae520403-1959-4121-b719-637790848b45|285e875a-79a4-43b5-926a-45b9f35823f3",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|121741501|f799a8c6-c1b2-445e-af17-347c1b3e4019|9b0f4b3d-9636-4466-adb9-631a4e8a66c7",
+          "copper_edge_clearance|182430000|113550000|ae520403-1959-4121-b719-637790848b45|c547c57d-f58f-44d9-a2ff-a833be98fc19",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|124341501|f799a8c6-c1b2-445e-af17-347c1b3e4019|2dde05bc-6f57-4abc-a45b-7ff307158911",
+          "copper_edge_clearance|182430000|127000000|ae520403-1959-4121-b719-637790848b45|764f48b0-1365-4734-b14a-497db3d552df",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|127291501|f799a8c6-c1b2-445e-af17-347c1b3e4019|1f22903f-b5dc-4337-a718-a3a9aef6a709",
+          "copper_edge_clearance|182430000|127000000|ae520403-1959-4121-b719-637790848b45|9b0f4b3d-9636-4466-adb9-631a4e8a66c7",
           ""
         ],
         [
-          "copper_edge_clearance|182425488|127291501|f799a8c6-c1b2-445e-af17-347c1b3e4019|7c28f676-8868-477e-ae70-7f2655e7d549",
+          "copper_edge_clearance|182430000|129950000|ae520403-1959-4121-b719-637790848b45|2dde05bc-6f57-4abc-a45b-7ff307158911",
+          ""
+        ],
+        [
+          "copper_edge_clearance|182430000|132550000|ae520403-1959-4121-b719-637790848b45|1f22903f-b5dc-4337-a718-a3a9aef6a709",
+          ""
+        ],
+        [
+          "copper_edge_clearance|182430000|132550000|ae520403-1959-4121-b719-637790848b45|7c28f676-8868-477e-ae70-7f2655e7d549",
           ""
         ]
       ],
@@ -295,9 +303,10 @@
         0.0,
         0.127,
         0.1524,
+        0.19,
         0.23,
         0.254,
-        0.4826,
+        0.35,
         1.0
       ],
       "tuning_pattern_settings": {
@@ -349,7 +358,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "B.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -370,10 +379,6 @@
   },
   "erc": {
     "erc_exclusions": [
-      [
-        "pin_not_connected|2374900|2540000|6d2ce2f7-b4be-42c1-b0bc-1315f4b695e4|00000000-0000-0000-0000-000000000000|/7df5c4db-2c52-4a30-8ac2-93959678fe01|/7df5c4db-2c52-4a30-8ac2-93959678fe01|",
-        ""
-      ],
       [
         "pin_to_pin|1143000|787400|c87ce2e2-01c2-4dce-9e81-4665f24db5bc|6124565f-fbf7-4fad-b328-45d6258dc233|/7df5c4db-2c52-4a30-8ac2-93959678fe01/18a1780a-172c-4495-a2d2-0a7c500268ab|/7df5c4db-2c52-4a30-8ac2-93959678fe01/18a1780a-172c-4495-a2d2-0a7c500268ab|/7df5c4db-2c52-4a30-8ac2-93959678fe01/18a1780a-172c-4495-a2d2-0a7c500268ab",
         ""
@@ -638,23 +643,23 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.1651,
-        "diff_pair_gap": 0.1524,
-        "diff_pair_width": 0.2159,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.16,
+        "diff_pair_width": 0.19,
         "name": "100 OHM DIFF",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2159,
+        "track_width": 0.19,
         "tuning_profile": ""
       },
       {
-        "clearance": 0.1524,
+        "clearance": 0.2,
         "name": "50 OHM",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.4826,
+        "track_width": 0.35,
         "tuning_profile": ""
       },
       {
@@ -672,26 +677,29 @@
     "net_colors": {
       "+1V8": "rgb(255, 0, 255)",
       "+3V3": "rgb(255, 0, 0)",
-      "/ADC_1/1V8_AVDD": "rgb(255, 255, 0)",
-      "/ADC_1/1V8_DVDD": "rgb(132, 132, 0)"
+      "+3V3_IN": "rgb(132, 0, 0)",
+      "+3V_RF": "rgb(255, 153, 0)",
+      "/ADC/1V8_AVDD": "rgb(255, 255, 0)",
+      "/ADC/1V8_LVDD": "rgb(132, 132, 0)",
+      "GND": "rgb(132, 132, 132)"
     },
     "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "100 OHM DIFF",
-        "pattern": "/ADC_1/IN*"
+        "pattern": "/ADC/*IN*"
       },
       {
         "netclass": "100 OHM DIFF",
-        "pattern": "/ADC_2/IN*"
+        "pattern": "/ADC_LCLK*"
       },
       {
         "netclass": "100 OHM DIFF",
-        "pattern": "/ADC2_D*"
+        "pattern": "/ADC_OUT*"
       },
       {
         "netclass": "100 OHM DIFF",
-        "pattern": "/ADC1_D*"
+        "pattern": "/ADC_FCLK*"
       },
       {
         "netclass": "100 OHM DIFF",
@@ -712,6 +720,98 @@
       {
         "netclass": "PWR",
         "pattern": "*1V8"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "/RF-TRANS_*/RFRX"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(U*-RFC)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(U*-RF1)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(U*-RF2)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(U*-UNBALANCE)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "/CAL-REF/CAL_RF*"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(C224-Pad2)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(C225-Pad2)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(R165-Pad2)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(R168-Pad2)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(R170-Pad2)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "/PWR&CLK/*_CLK"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "/PWR&CLK/CLK_REF"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "Net-(U4-CLKOUT*)"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "*/XTAL_MAX"
+      },
+      {
+        "netclass": "50 OHM",
+        "pattern": "/ADC/CLKP_ADC"
+      },
+      {
+        "netclass": "100 OHM DIFF",
+        "pattern": "Net-(U*A-RXRF*)"
+      },
+      {
+        "netclass": "100 OHM DIFF",
+        "pattern": "Net-(U24A-TXRF*)"
+      },
+      {
+        "netclass": "100 OHM DIFF",
+        "pattern": "Net-(C212-Pad1)"
+      },
+      {
+        "netclass": "100 OHM DIFF",
+        "pattern": "Net-(C213-Pad1)"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "+3V_RF"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "+3V3_IN"
+      },
+      {
+        "netclass": "PWR",
+        "pattern": "/ADC/1V8_*"
       }
     ]
   },
@@ -720,7 +820,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "../Production/RevA.0/Gerbers/",
+      "plot": "C:/Users/minad/OneDrive/Dokumente/GitHub/RA-Sentinel/RASRF2400WBMC/Hardware/Production/RevB.0/Gerbers/",
       "pos_files": "RASRF2400WBMC-A.0/",
       "specctra_dsn": "",
       "step": "RASRF2400WBMC.step",
@@ -735,7 +835,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "..\\Production\\RevB.0\\BoM\\RASRF2400WBMC_BoM_Rev_B-0.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -769,6 +869,12 @@
           "show": true
         },
         {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": true
+        },
+        {
           "group_by": true,
           "label": "DNP",
           "name": "${DNP}",
@@ -778,19 +884,13 @@
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Footprint",
-          "name": "Footprint",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -820,6 +920,12 @@
           "group_by": false,
           "label": "Manufacturer_Part_Number",
           "name": "Manufacturer_Part_Number",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
           "show": true
         },
         {
@@ -854,14 +960,14 @@
         },
         {
           "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": true
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         },
         {
           "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
+          "label": "LCSC",
+          "name": "LCSC",
           "show": false
         }
       ],
@@ -870,7 +976,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Manufacturer_Part_Number"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -918,7 +1024,7 @@
       {
         "filename": "RASRF2400WBMC.kicad_sch",
         "name": "RASRF2400WBMC",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "7df5c4db-2c52-4a30-8ac2-93959678fe01"
       }
     ],
     "used_designators": "",
@@ -927,7 +1033,7 @@
   "sheets": [
     [
       "7df5c4db-2c52-4a30-8ac2-93959678fe01",
-      "Root"
+      "RASRF2400WBMC"
     ],
     [
       "18a1780a-172c-4495-a2d2-0a7c500268ab",
@@ -935,7 +1041,7 @@
     ],
     [
       "d73dfacb-a91f-433c-bac4-0893d4dc46d1",
-      "uCONTROLLER&LLV-SHIFTER"
+      "uCONTROLLER&LVL-SHIFTER"
     ],
     [
       "406c9b7a-22ba-4cb1-a5b6-47c8790c2373",
@@ -954,16 +1060,16 @@
       "RF-TRANS_4"
     ],
     [
-      "2054f57a-6b29-45c3-9309-b7e283baf4c1",
-      "ADC_1"
+      "c5a1f0e2-7b3d-4e8a-9c41-2f6d8e0b5a17",
+      "CAL-REF"
     ],
     [
-      "e7412be1-2e2d-42e4-bb9c-24531c199fcf",
-      "ADC_2"
+      "2054f57a-6b29-45c3-9309-b7e283baf4c1",
+      "ADC"
     ],
     [
       "f0f34c2d-9391-4b75-b64a-a0c7c3dc8c47",
-      "PICE-CONN"
+      "PCIE-CONN"
     ]
   ],
   "text_variables": {},
