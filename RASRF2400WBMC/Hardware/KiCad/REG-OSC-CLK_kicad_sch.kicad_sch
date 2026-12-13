@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "RASentinel Radio Frontend 2400MHz Wideband Multi-Channel ")
-		(date "2026-11-22")
-		(rev "B")
+		(date "2026-12-13")
+		(rev "B.0")
 		(company "Mina Daneshpajouh")
 	)
 	(lib_symbols
@@ -2835,7 +2835,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RASRF2400WBMC:LD1117DT33TR"
+		(symbol "RASRF2400WBMC:LD1117DT18CTR"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2844,7 +2844,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U2"
+			(property "Reference" "U"
 				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2854,7 +2854,7 @@
 					)
 				)
 			)
-			(property "Value" "LD1117DT33TR"
+			(property "Value" "LD1117DT18CTR"
 				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2864,7 +2864,7 @@
 					)
 				)
 			)
-			(property "Footprint" "DPAK456P1010X240-3N"
+			(property "Footprint" "RASRF2400WBMC-FPs:DPAK456P1010X240-3N"
 				(at -0.254 -14.732 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2887,7 +2887,7 @@
 					)
 				)
 			)
-			(property "Description" "IC, LDO Regulator, 3.3V, 800mA, Fixed, DPAK (TO-252), T&R"
+			(property "Description" "IC, LDO Regulator, 1.8V, 800mA, Fixed, DPAK (TO-252), T&R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2945,7 +2945,7 @@
 					)
 				)
 			)
-			(property "Manufacturer_Part_Number" "LD1117DT33TR"
+			(property "Manufacturer_Part_Number" "LD1117DT18CTR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2956,7 +2956,7 @@
 					)
 				)
 			)
-			(symbol "LD1117DT33TR_0_0"
+			(symbol "LD1117DT18CTR_0_0"
 				(rectangle
 					(start -10.16 -5.08)
 					(end 10.16 5.08)
@@ -2969,7 +2969,7 @@
 					)
 				)
 			)
-			(symbol "LD1117DT33TR_1_0"
+			(symbol "LD1117DT18CTR_1_0"
 				(pin passive line
 					(at -15.24 -3.81 0)
 					(length 5.08)
@@ -3178,9 +3178,9 @@
 		)
 		(uuid "1a86ade9-df9e-4508-b83c-f03865438f7e")
 	)
-	(text "L-H->~3V"
+	(text "EN L-H at ~2.6V (75K/68.1K, 1.22V thr.)"
 		(exclude_from_sim no)
-		(at 54.356 84.074 0)
+		(at 50.546 76.962 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4686,16 +4686,6 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 43.18) (xy 116.84 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee7b1f9f-12eb-48e7-8462-e065d0431382")
-	)
-	(wire
-		(pts
 			(xy 92.71 153.67) (xy 95.25 153.67)
 		)
 		(stroke
@@ -4794,7 +4784,7 @@
 		)
 		(uuid "613b770c-3122-4d1b-a870-e364bbb14d79")
 	)
-	(label "3V3"
+	(label "3V3_IN"
 		(at 31.75 144.78 0)
 		(effects
 			(font
@@ -4804,7 +4794,7 @@
 		)
 		(uuid "6911bed2-c704-4468-945c-8110cb1cf5ad")
 	)
-	(label "3V"
+	(label "3V_RF"
 		(at 149.86 78.74 0)
 		(effects
 			(font
@@ -4868,8 +4858,8 @@
 		)
 		(uuid "34eb01e1-593c-41ec-b1ba-5a4cc349c757")
 	)
-	(hierarchical_label "3V3"
-		(shape output)
+	(hierarchical_label "3V3_IN"
+		(shape input)
 		(at 22.86 24.13 180)
 		(effects
 			(font
@@ -5071,107 +5061,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 95.25 142.24 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1053abb9-9b8a-4c60-9262-b3c6ee73cf8c")
-		(property "Reference" "R9"
-			(at 91.44 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10K"
-			(at 97.79 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 97.028 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Res, Thick Film, 10kΩ, 1/10W, 0603, ±1%"
-			(at 95.25 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Yageo"
-			(at 95.25 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL"
-			(at 95.25 142.24 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9155fed7-69c7-4aac-95b4-d1807e39914f")
-		)
-		(pin "1"
-			(uuid "f776fe43-cab4-4021-a149-844e1300b5f7")
-		)
-		(instances
-			(project "RASRF2400WBMC"
-				(path "/7df5c4db-2c52-4a30-8ac2-93959678fe01/18a1780a-172c-4495-a2d2-0a7c500268ab"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 99.06 138.43 0)
 		(unit 1)
@@ -5308,7 +5197,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.56 145.288 90)
 			(hide yes)
 			(show_name no)
@@ -5330,7 +5219,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 33Ω, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 33Ω, 1/16W, 0402, ±1%"
 			(at 162.56 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -5352,7 +5241,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0733RL"
+		(property "Manufacturer_Part_Number" "RC0402FR-0733RL"
 			(at 162.56 143.51 90)
 			(hide yes)
 			(show_name no)
@@ -5670,7 +5559,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.56 156.718 90)
 			(hide yes)
 			(show_name no)
@@ -5692,7 +5581,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 33Ω, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 33Ω, 1/16W, 0402, ±1%"
 			(at 162.56 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -5714,7 +5603,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0733RL"
+		(property "Manufacturer_Part_Number" "RC0402FR-0733RL"
 			(at 162.56 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -5849,7 +5738,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 62.738 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -5871,7 +5760,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 68.1kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 68.1kΩ, 1/16W, 0402, ±1%"
 			(at 60.96 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5893,7 +5782,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0768K1L"
+		(property "Manufacturer_Part_Number" "RC0402FR-0768K1L"
 			(at 60.96 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -6290,7 +6179,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 64.77 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6312,7 +6201,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, MLCC, 1µF, 25V, X7R, 0603, ±10%"
+		(property "Description" "Cap, MLCC, 1µF, 10V, X5R, 0402, ±10%"
 			(at 64.77 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6334,7 +6223,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM188R71E105KA12D"
+		(property "Manufacturer_Part_Number" "GRM155R61A105KE15D"
 			(at 64.77 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6391,7 +6280,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 67.31 168.148 90)
 			(hide yes)
 			(show_name no)
@@ -6413,7 +6302,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 0Ω, 1/10W, 0603, Jumper"
+		(property "Description" "Res, Thick Film, 0Ω, 1/16W, 0402, Jumper"
 			(at 67.31 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -6435,7 +6324,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603JR-070RL"
+		(property "Manufacturer_Part_Number" "RC0402JR-070RL"
 			(at 67.31 166.37 90)
 			(hide yes)
 			(show_name no)
@@ -6594,7 +6483,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.56 160.528 90)
 			(hide yes)
 			(show_name no)
@@ -6616,7 +6505,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 33Ω, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 33Ω, 1/16W, 0402, ±1%"
 			(at 162.56 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6638,7 +6527,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0733RL"
+		(property "Manufacturer_Part_Number" "RC0402FR-0733RL"
 			(at 162.56 158.75 90)
 			(hide yes)
 			(show_name no)
@@ -6798,7 +6687,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 82.55 155.448 90)
 			(hide yes)
 			(show_name no)
@@ -6820,7 +6709,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 0Ω, 1/10W, 0603, Jumper"
+		(property "Description" "Res, Thick Film, 0Ω, 1/16W, 0402, Jumper"
 			(at 82.55 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -6842,7 +6731,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603JR-070RL"
+		(property "Manufacturer_Part_Number" "RC0402JR-070RL"
 			(at 82.55 153.67 90)
 			(hide yes)
 			(show_name no)
@@ -6980,7 +6869,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 50.8 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7002,7 +6891,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, MLCC, 100nF, 50V, X7R, 0603, ±10%"
+		(property "Description" "Cap, MLCC, 100nF, 10V, X7R, 0402, ±10%"
 			(at 50.8 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7024,7 +6913,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM188R71H104KA93D"
+		(property "Manufacturer_Part_Number" "GRM155R71A104KA01D"
 			(at 50.8 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -7658,7 +7547,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 59.69 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7680,7 +7569,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, MLCC, 1µF, 25V, X7R, 0603, ±10%"
+		(property "Description" "Cap, MLCC, 1µF, 10V, X5R, 0402, ±10%"
 			(at 59.69 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7702,7 +7591,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM188R71E105KA12D"
+		(property "Manufacturer_Part_Number" "GRM155R61A105KE15D"
 			(at 59.69 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7995,7 +7884,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.56 152.908 90)
 			(hide yes)
 			(show_name no)
@@ -8017,7 +7906,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 33Ω, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 33Ω, 1/16W, 0402, ±1%"
 			(at 162.56 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8039,7 +7928,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0733RL"
+		(property "Manufacturer_Part_Number" "RC0402FR-0733RL"
 			(at 162.56 151.13 90)
 			(hide yes)
 			(show_name no)
@@ -8060,84 +7949,6 @@
 			(project "RASRF2400WBMC"
 				(path "/7df5c4db-2c52-4a30-8ac2-93959678fe01/18a1780a-172c-4495-a2d2-0a7c500268ab"
 					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V8")
-		(at 116.84 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "814c1d9f-e6b5-46d8-9e41-1bd104186abd")
-		(property "Reference" "#PWR044"
-			(at 116.84 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1V8"
-			(at 116.84 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 116.84 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 116.84 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 116.84 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "32c9b8ae-5d48-40f0-846a-46b5906f7e46")
-		)
-		(instances
-			(project "RASRF2400WBMC"
-				(path "/7df5c4db-2c52-4a30-8ac2-93959678fe01/18a1780a-172c-4495-a2d2-0a7c500268ab"
-					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -8799,7 +8610,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.56 149.098 90)
 			(hide yes)
 			(show_name no)
@@ -8821,7 +8632,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 33Ω, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 33Ω, 1/16W, 0402, ±1%"
 			(at 162.56 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8843,7 +8654,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0733RL"
+		(property "Manufacturer_Part_Number" "RC0402FR-0733RL"
 			(at 162.56 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -9343,7 +9154,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 162.56 141.478 90)
 			(hide yes)
 			(show_name no)
@@ -9365,7 +9176,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 33Ω, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 33Ω, 1/16W, 0402, ±1%"
 			(at 162.56 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -9387,7 +9198,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0733RL"
+		(property "Manufacturer_Part_Number" "RC0402FR-0733RL"
 			(at 162.56 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -9928,7 +9739,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "100K"
 			(at 97.79 161.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9960,7 +9771,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 10kΩ, 1/16W, 0402, ±1%"
+		(property "Description" "Res, Thick Film, 100kΩ, 1/16W, 0402, ±1%"
 			(at 95.25 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -9982,7 +9793,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-0710KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-07100KL"
 			(at 95.25 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -10396,7 +10207,108 @@
 		)
 	)
 	(symbol
-		(lib_id "RASRF2400WBMC:LD1117DT33TR")
+		(lib_id "Device:R")
+		(at 95.25 142.24 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4b70b12-1586-4218-99ba-58c3725efc7d")
+		(property "Reference" "R9"
+			(at 93.218 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 97.79 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 97.028 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Res, Thick Film, 100kΩ, 1/16W, 0402, ±1%"
+			(at 95.25 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Yageo"
+			(at 95.25 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0402FR-07100KL"
+			(at 95.25 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "86085ef9-965a-4208-8dad-16347c25ae3d")
+		)
+		(pin "1"
+			(uuid "57719ae5-81e8-4041-b6dd-dc9365bfa236")
+		)
+		(instances
+			(project "RASRF2400WBMC"
+				(path "/7df5c4db-2c52-4a30-8ac2-93959678fe01/18a1780a-172c-4495-a2d2-0a7c500268ab"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RASRF2400WBMC:LD1117DT18CTR")
 		(at 72.39 49.53 0)
 		(unit 1)
 		(body_style 1)
@@ -10507,7 +10419,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LD1117DT18CTR, LD1117DT18TR"
+		(property "Manufacturer_Part_Number" "LD1117DT18CTR"
 			(at 72.39 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -10713,7 +10625,7 @@
 				)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "75K"
 			(at 54.61 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10723,7 +10635,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 54.61 84.582 90)
 			(hide yes)
 			(show_name no)
@@ -10745,7 +10657,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 100kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 75kΩ, 1/16W, 0402, ±1%"
 			(at 54.61 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10767,7 +10679,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-0775KL"
 			(at 54.61 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -10929,7 +10841,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 124.46 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10951,7 +10863,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, MLCC, 1µF, 25V, X7R, 0603, ±10%"
+		(property "Description" "Cap, MLCC, 1µF, 10V, X5R, 0402, ±10%"
 			(at 124.46 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10973,7 +10885,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM188R71E105KA12D"
+		(property "Manufacturer_Part_Number" "GRM155R61A105KE15D"
 			(at 124.46 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -11021,7 +10933,7 @@
 				)
 			)
 		)
-		(property "Value" "BLM18SG331TN1B"
+		(property "Value" "BLM18SG331TN1D"
 			(at 49.53 20.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11075,7 +10987,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BLM18SG331TN1D "
+		(property "Manufacturer_Part_Number" "BLM18SG331TN1D"
 			(at 43.18 24.13 90)
 			(hide yes)
 			(show_name no)

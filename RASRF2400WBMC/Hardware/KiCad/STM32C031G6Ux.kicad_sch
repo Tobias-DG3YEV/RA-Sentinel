@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "RASentinel Radio Frontend 2400MHz Wideband Multi-Channel ")
-		(date "2026-11-22")
-		(rev "B")
+		(date "2026-12-13")
+		(rev "B.0")
 		(company "Mina Daneshpajouh")
 	)
 	(lib_symbols
@@ -2203,7 +2203,7 @@
 				)
 			)
 			(symbol "SN74AXC4T774RSVR_1_1"
-				(pin input line
+				(pin bidirectional line
 					(at -20.32 -2.54 0)
 					(length 5.08)
 					(name "A1"
@@ -2221,7 +2221,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -20.32 -5.08 0)
 					(length 5.08)
 					(name "A2"
@@ -2239,7 +2239,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -20.32 -7.62 0)
 					(length 5.08)
 					(name "A3"
@@ -2257,7 +2257,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin bidirectional line
 					(at -20.32 -10.16 0)
 					(length 5.08)
 					(name "A4"
@@ -2275,7 +2275,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at 20.32 -10.16 180)
 					(length 5.08)
 					(name "B4"
@@ -2293,7 +2293,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin bidirectional line
 					(at 20.32 -7.62 180)
 					(length 5.08)
 					(name "B3"
@@ -2311,7 +2311,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin bidirectional line
 					(at 20.32 -5.08 180)
 					(length 5.08)
 					(name "B2"
@@ -2329,7 +2329,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin bidirectional line
 					(at 20.32 -2.54 180)
 					(length 5.08)
 					(name "B1"
@@ -3339,6 +3339,12 @@
 		(uuid "84cad249-0cd6-4fae-97be-ccf948b8c4d6")
 	)
 	(junction
+		(at 181.61 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92b674fc-13d6-4822-90b7-8bd982ffad32")
+	)
+	(junction
 		(at 33.02 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3405,12 +3411,6 @@
 		(uuid "f609a434-4a9c-421d-a149-0378d5ac449f")
 	)
 	(junction
-		(at 181.61 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f8e496b2-12d3-4ca7-b6cd-01a263f3ed5b")
-	)
-	(junction
 		(at 109.22 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3454,6 +3454,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 83.82) (xy 161.29 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05714054-afee-49f8-8a2e-ff9ea5a48921")
+	)
+	(wire
+		(pts
 			(xy 165.1 55.88) (xy 165.1 54.61)
 		)
 		(stroke
@@ -3484,16 +3494,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 74.93) (xy 88.9 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09c8c2b8-cd8b-421e-9fa7-5fa410e91099")
-	)
-	(wire
-		(pts
 			(xy 33.02 55.88) (xy 35.56 55.88)
 		)
 		(stroke
@@ -3501,6 +3501,16 @@
 			(type default)
 		)
 		(uuid "0a2fca88-e1ee-48f0-ab24-04d3c7a5de91")
+	)
+	(wire
+		(pts
+			(xy 181.61 87.63) (xy 187.96 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a6b4d3d-4256-4924-ad6c-ee5114fdb5f4")
 	)
 	(wire
 		(pts
@@ -3634,13 +3644,13 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 87.63) (xy 185.42 87.63)
+			(xy 190.5 82.55) (xy 195.58 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1f199959-9381-42a6-9602-5915161c5b25")
+		(uuid "1d72a1a8-b3c8-407a-909e-c94320649691")
 	)
 	(wire
 		(pts
@@ -3691,16 +3701,6 @@
 			(type default)
 		)
 		(uuid "2cf772a8-bd8d-41e9-8184-b55e7ee23885")
-	)
-	(wire
-		(pts
-			(xy 181.61 82.55) (xy 181.61 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31b7c869-0f60-4566-8369-32f0b68f7b03")
 	)
 	(wire
 		(pts
@@ -3831,6 +3831,16 @@
 			(type default)
 		)
 		(uuid "482933f6-8562-44fd-8c8c-3306f6693dd0")
+	)
+	(wire
+		(pts
+			(xy 165.1 55.88) (xy 172.72 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48bcd5b9-24de-4c3e-a90f-d5e693af2f3e")
 	)
 	(wire
 		(pts
@@ -4025,6 +4035,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 83.82) (xy 142.24 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b276bb1-b90c-4c73-8d77-be0d7da834bf")
+	)
+	(wire
+		(pts
 			(xy 83.82 91.44) (xy 88.9 91.44)
 		)
 		(stroke
@@ -4042,16 +4062,6 @@
 			(type default)
 		)
 		(uuid "6b50c951-0898-4d6a-ab7c-7e6286c6fea9")
-	)
-	(wire
-		(pts
-			(xy 181.61 82.55) (xy 195.58 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c6e4699-0825-47df-8ff1-4b3b8440d6ec")
 	)
 	(wire
 		(pts
@@ -4173,16 +4183,6 @@
 			(type default)
 		)
 		(uuid "8440df84-db8c-48e5-a3c6-7ae11d2f8a20")
-	)
-	(wire
-		(pts
-			(xy 185.42 87.63) (xy 185.42 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "855c943b-5e1a-48ca-9256-c5997a15bcf9")
 	)
 	(wire
 		(pts
@@ -4459,16 +4459,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 83.82) (xy 161.29 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc1ab314-0f2c-4bfe-a67b-c7399fcfb8ae")
-	)
-	(wire
-		(pts
 			(xy 162.56 72.39) (xy 158.75 72.39)
 		)
 		(stroke
@@ -4519,7 +4509,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 82.55) (xy 181.61 80.01)
+			(xy 181.61 80.01) (xy 181.61 85.09)
 		)
 		(stroke
 			(width 0)
@@ -4918,7 +4908,7 @@
 		(uuid "3a77079e-ae62-4e81-803e-b46c6681bfaa")
 	)
 	(label "LVL_SH_EN"
-		(at 149.86 83.82 0)
+		(at 156.21 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4957,7 +4947,7 @@
 		)
 		(uuid "50166854-178b-4c87-8210-bbd5d4e0da3f")
 	)
-	(label "SPI_SCLK"
+	(label "SPI_MISO"
 		(at 195.58 95.25 0)
 		(effects
 			(font
@@ -4996,6 +4986,16 @@
 			(justify left bottom)
 		)
 		(uuid "76bdff7c-d470-44d6-ba2d-b94f5ef172a3")
+	)
+	(label "LVL_SH_EN"
+		(at 88.9 74.93 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "887c1779-ac83-419a-98b3-b258e0ee31b8")
 	)
 	(label "SCLK"
 		(at 166.37 127 0)
@@ -5037,6 +5037,26 @@
 		)
 		(uuid "c2ff6749-de34-48ba-be49-e47ee7ea315c")
 	)
+	(label "CS_MAX1_MCU"
+		(at 85.09 74.93 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c97e0367-d0d6-4ab0-a99f-b868789c153e")
+	)
+	(label "CS_MAX1_MCU"
+		(at 142.24 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c99428fb-34c1-4ac8-8ced-ba5025c3da92")
+	)
 	(label "I2C_SCL"
 		(at 45.72 106.68 0)
 		(effects
@@ -5067,7 +5087,7 @@
 		)
 		(uuid "d98c65e7-733f-4161-985b-736c893b49e5")
 	)
-	(label "SPI_MISO"
+	(label "SPI_SCLK"
 		(at 195.58 100.33 0)
 		(effects
 			(font
@@ -5132,7 +5152,7 @@
 		)
 		(uuid "24731537-6e30-4164-afa3-4ee387250775")
 	)
-	(hierarchical_label "SPI_SCK"
+	(hierarchical_label "SPI_SCLK"
 		(shape output)
 		(at 80.01 95.25 180)
 		(effects
@@ -5189,7 +5209,7 @@
 	)
 	(hierarchical_label "SPI_SDO_ADC"
 		(shape input)
-		(at 266.7 100.33 0)
+		(at 266.7 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5332,7 +5352,7 @@
 	)
 	(hierarchical_label "SPI_SCLK_ADC"
 		(shape output)
-		(at 266.7 95.25 0)
+		(at 266.7 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5340,6 +5360,17 @@
 			(justify left)
 		)
 		(uuid "d5865e61-62cc-4bc9-b0ec-a88693bdb349")
+	)
+	(hierarchical_label "DOUT_MAX5"
+		(shape input)
+		(at 172.72 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7d1dab6-b7d9-49c4-8184-049151129a7d")
 	)
 	(hierarchical_label "RSSI_MAX_4"
 		(shape input)
@@ -5579,7 +5610,6 @@
 		(uuid "0bb571c0-bfd2-4316-982a-37707658168e")
 		(property "Reference" "R33"
 			(at 179.07 82.55 90)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5588,7 +5618,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "4K7"
 			(at 176.53 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5620,7 +5650,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 10kΩ, 1/16W, 0402, ±1%"
+		(property "Description" "Res, Thick Film, 4.7kΩ, 1/16W, 0402, ±1%"
 			(at 176.53 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5642,7 +5672,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-0710KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-074K7L"
 			(at 176.53 82.55 90)
 			(hide yes)
 			(show_name no)
@@ -5778,7 +5808,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 82.55 57.658 90)
 			(hide yes)
 			(show_name no)
@@ -5800,7 +5830,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 0Ω, 1/10W, 0603, Jumper"
+		(property "Description" "Res, Thick Film, 0Ω, 1/16W, 0402, Jumper"
 			(at 82.55 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5822,7 +5852,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603JR-070RL"
+		(property "Manufacturer_Part_Number" "RC0402JR-070RL"
 			(at 82.55 55.88 90)
 			(hide yes)
 			(show_name no)
@@ -6204,7 +6234,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 46.99 84.328 90)
 			(hide yes)
 			(show_name no)
@@ -6226,7 +6256,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 1kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 1kΩ, 1/16W, 0402, ±1%"
 			(at 46.99 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6248,7 +6278,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
 			(at 46.99 82.55 90)
 			(hide yes)
 			(show_name no)
@@ -6465,7 +6495,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 64.77 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6487,7 +6517,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap, MLCC, 100nF, 50V, X7R, 0603, ±10%"
+		(property "Description" "Cap, MLCC, 100nF, 10V, X7R, 0402, ±10%"
 			(at 64.77 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6509,7 +6539,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM188R71H104KA93D"
+		(property "Manufacturer_Part_Number" "GRM155R71A104KA01D"
 			(at 64.77 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6566,7 +6596,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 55.88 81.788 90)
 			(hide yes)
 			(show_name no)
@@ -6588,7 +6618,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 1kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 1kΩ, 1/16W, 0402, ±1%"
 			(at 55.88 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6610,7 +6640,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
 			(at 55.88 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -6745,7 +6775,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 36.83 86.868 90)
 			(hide yes)
 			(show_name no)
@@ -6767,7 +6797,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 1kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 1kΩ, 1/16W, 0402, ±1%"
 			(at 36.83 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6789,7 +6819,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
 			(at 36.83 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -7123,7 +7153,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 185.42 92.71 0)
+		(at 190.5 82.55 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7155,7 +7185,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 92.71 0)
+			(at 190.5 82.55 270)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7166,7 +7196,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 92.71 0)
+			(at 190.5 82.55 270)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7177,7 +7207,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 185.42 92.71 0)
+			(at 190.5 82.55 270)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7594,7 +7624,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 194.31 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9257,7 +9287,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 66.802 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -9279,7 +9309,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 100kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 100kΩ, 1/16W, 0402, ±1%"
 			(at 68.58 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9301,7 +9331,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07100KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-07100KL"
 			(at 68.58 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -10236,7 +10266,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 160.528 77.47 90)
 			(hide yes)
 			(show_name no)
@@ -10258,7 +10288,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 1kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 1kΩ, 1/16W, 0402, ±1%"
 			(at 158.75 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -10280,7 +10310,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
 			(at 158.75 77.47 90)
 			(hide yes)
 			(show_name no)
@@ -10574,7 +10604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 81.28 76.708 90)
 			(hide yes)
 			(show_name no)
@@ -10596,7 +10626,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 1kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 1kΩ, 1/16W, 0402, ±1%"
 			(at 81.28 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10618,7 +10648,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
 			(at 81.28 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -11924,7 +11954,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 64.77 79.248 90)
 			(hide yes)
 			(show_name no)
@@ -11946,7 +11976,7 @@
 				)
 			)
 		)
-		(property "Description" "Res, Thick Film, 1kΩ, 1/10W, 0603, ±1%"
+		(property "Description" "Res, Thick Film, 1kΩ, 1/16W, 0402, ±1%"
 			(at 64.77 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11968,7 +11998,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL"
+		(property "Manufacturer_Part_Number" "RC0402FR-071KL"
 			(at 64.77 77.47 90)
 			(hide yes)
 			(show_name no)
